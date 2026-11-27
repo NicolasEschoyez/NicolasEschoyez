@@ -44,10 +44,12 @@ Me interesa la **Ingeniería de Datos**, el desarrollo de software y la creació
 
 ### 📂 Experiencia y proyectos
 
-**🏛️ SeCyT — Análisis y modelado de un sistema de gestión de I+D**  
+**🏛️ [SeCyT — Análisis y modelado de un sistema de gestión de I+D](https://github.com/NicolasEschoyez/secyt-gestion-id)**  
 *Proyecto integrador académico · UTN San Francisco · 2026*
 
-Participé en el relevamiento de procesos de la Secretaría de Ciencia y Tecnología, desde las entrevistas y el análisis de requisitos hasta el diseño de una propuesta de sistema.
+Desarrollé el análisis del sistema desde el relevamiento de procesos y requisitos hasta la propuesta de solución y su prototipo interactivo.
+
+[📂 Ver repositorio](https://github.com/NicolasEschoyez/secyt-gestion-id) · [🚀 Probar demostración](https://nicolaseschoyez.github.io/secyt-gestion-id/)
 
 - Modelado de procesos con **BPMN**.
 - Documentación de requerimientos en una **SRS**.

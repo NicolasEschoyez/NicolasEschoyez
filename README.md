@@ -8,7 +8,7 @@ Me interesa la **Ingeniería de Datos**, el desarrollo de software y la creació
 
 *Aprendiendo, analizando y construyendo soluciones con tecnología.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nico--Ez-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Nico-Ez)
+[![GitHub](https://img.shields.io/badge/GitHub-NicolasEschoyez-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/NicolasEschoyez)
 ![Data Engineering](https://img.shields.io/badge/Inter%C3%A9s-Data%20Engineering-0F766E?style=flat-square)
 
 </div>
@@ -71,7 +71,7 @@ Participé en el relevamiento de procesos de la Secretaría de Ciencia y Tecnolo
 
 Me interesan las **pasantías, oportunidades junior y proyectos colaborativos**, especialmente en ingeniería de datos, bases de datos y análisis de sistemas.
 
-Podés ver mi trabajo y los proyectos que vaya publicando en [mis repositorios de GitHub](https://github.com/Nico-Ez?tab=repositories).
+Podés ver mi trabajo y los proyectos que vaya publicando en [mis repositorios de GitHub](https://github.com/NicolasEschoyez?tab=repositories).
 
 ---
 
